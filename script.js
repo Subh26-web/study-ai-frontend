@@ -1,6 +1,6 @@
 
 // 1. GLOBAL API SETTINGS & REUSABLE ACCESS UTILITIES
-const API_BASE_URL = "http://localhost:5000/api/study"; 
+const API_BASE_URL = "https://studyaibackend-9xda.onrender.com/api/study"; 
 
 const getAuthToken = () => localStorage.getItem("studyGeniusToken");
 const getActiveUser = () => JSON.parse(localStorage.getItem("studyGeniusUser"));

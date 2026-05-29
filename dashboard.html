@@ -175,7 +175,7 @@ async function syncLiveDashboardMetrics() {
   if (!activeSessionToken) return;
 
   try {
-    const response = await fetch("http://localhost:5000/api/study/history", {
+    const response = await fetch("https://studyaibackend-9xda.onrender.com/api/study/history", {
       method: "GET",
       headers: {
         "Authorization": `Bearer ${activeSessionToken}`,
